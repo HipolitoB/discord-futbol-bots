@@ -1,0 +1,76 @@
+{
+  "cooldown_seconds": 15,
+  "personas": {
+    "robot_912": {
+      "username": "Robot 9/12",
+      "rules": [
+        {
+          "id": "nueve_doce",
+          "type": "regex",
+          "pattern": "(?<!\\d)(9[/\\-.]12|09[/\\-.]12|9 de diciembre|bernabeu)(?!\\d)",
+          "replies": ["El hombre que..."]
+        },
+        {
+          "id": "tres_uno_quintero",
+          "type": "all_tokens",
+          "tokens": ["\\b3\\b", "\\b1\\b"],
+          "also_match_regex": "\\b3\\s*[-:/]\\s*1\\b",
+          "replies": ["QUINTEROOOOO 🗣️🗣️🗣️ https://youtube.com/shorts/VYbFclCh0vI"]
+        },
+        {
+          "id": "cobra_le_pego",
+          "type": "regex",
+          "pattern": "\\b(la\\s+)?cobra\\b",
+          "replies": ["le pegó"]
+        },
+        {
+          "id": "davo_mastantuono",
+          "type": "regex",
+          "pattern": "\\bdavo+\\b",
+          "replies": ["MASTANTUONOOOOOOOOOOOO"]
+        }
+      ]
+    },
+    "gerson": {
+      "username": "Bot Gerson",
+      "rules": [
+        {
+          "id": "gerson_quote",
+          "type": "regex",
+          "pattern": "\\bgerson\\b",
+          "replies": ["Gerson en el medio campo no perdona."]
+        }
+      ]
+    },
+    "maradona": {
+      "username": "Bot Maradona",
+      "rules": [
+        {
+          "id": "diego_quotes",
+          "type": "regex",
+          "pattern": "\\b(maradona|d10s|barrilete|mano de dios|86)\\b",
+          "replies": [
+            "Eeeeh... fobal.",
+            "La pelota no se mancha.",
+            "¡Lástima a nadie, maestro!"
+          ]
+        }
+      ]
+    },
+    "messi": {
+      "username": "Bot Messi",
+      "rules": [
+        {
+          "id": "messi_quotes",
+          "type": "regex",
+          "pattern": "\\b(messi|la pulga|bobo|anda pa alla|18/12|qatar|scaloneta)\\b",
+          "replies": [
+            "¿Qué mirás, bobo? Andá pa' allá, bobo.",
+            "Hermosa mañana, ¿verdad?",
+            "Fulbo."
+          ]
+        }
+      ]
+    }
+  }
+}
