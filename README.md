@@ -1,10 +1,20 @@
-# `discord-futbol-bots` — Argentine Fútbol Meme Bot Suite
+# discord-futbol-bots
 
-Four-persona Discord bot suite (*Robot 9/12*, *Gerson*, etc.) built in Python with keyword/regex trigger matching and unit tests.
+## About
 
-## Quick Start
-1. Set your bot token in a local `.env` file (never commit secrets).
-2. Run offline trigger matching tests:
+`discord-futbol-bots` is a four-persona Argentine football Discord meme bot suite (`Robot 9/12`, `Gerson`, and companion personas) built in Python with regex/keyword trigger matching.
+
+## Features
+
+- **Multi-Persona Dispatch:** Routes chat triggers to distinct character responses.
+- **Offline Trigger Tests:** Validates pattern matching without requiring a live Discord gateway connection.
+
+## How to Use
+
+### Setup & Tests
+
+Set your Discord bot token in a local `.env` file, then run offline tests:
+
 ```bash
 python -m unittest discover -s tests -v
 ```
