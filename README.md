@@ -1,15 +1,10 @@
-# Discord Argentine Fútbol Meme Bot Suite
+# `discord-futbol-bots` — Argentine Fútbol Meme Bot Suite
 
-Four-persona Argentine fútbol Discord meme bot (`Robot 9/12`, `Bot Gerson`, `Bot Maradona`, and `Bot Messi`) driven by declarative rules in `triggers.json` with snowflake/URL noise stripping, accent folding, and per-channel cooldowns.
+Four-persona Discord bot suite (*Robot 9/12*, *Gerson*, etc.) built in Python with keyword/regex trigger matching and unit tests.
 
 ## Quick Start
-```powershell
-pip install -r requirements.txt
-# Set DISCORD_BOT_TOKEN in .env (never commit secrets)
-python bot.py
-```
-
-## Run Offline Unit Tests
-```powershell
+1. Set your bot token in a local `.env` file (never commit secrets).
+2. Run offline trigger matching tests:
+```bash
 python -m unittest discover -s tests -v
 ```
